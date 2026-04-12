@@ -1,26 +1,157 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=VT323&display=swap');
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #05060f;
+  --foreground: #e2e8f0;
+  --retro-blue: #4a90d9;
+  --retro-gold: #d4a017;
+  --retro-red: #c53030;
+  --retro-green: #38a169;
+  --retro-dark: #0a0e27;
+  --retro-panel: #1a1a2e;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-pixel: 'Press Start 2P', monospace;
+  --font-retro: 'VT323', monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+* {
+  image-rendering: auto;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: 'VT323', monospace;
+  overflow: hidden;
+}
+
+.font-pixel {
+  font-family: 'Press Start 2P', monospace;
+}
+
+.font-retro {
+  font-family: 'VT323', monospace;
+}
+
+/* Retro screen glow */
+.screen-glow {
+  box-shadow:
+    0 0 60px rgba(74, 144, 217, 0.1),
+    inset 0 0 60px rgba(74, 144, 217, 0.05);
+}
+
+/* Pixel border style */
+.pixel-border {
+  border: 3px solid;
+  border-image:
+    linear-gradient(
+      135deg,
+      rgba(255,255,255,0.3) 0%,
+      rgba(255,255,255,0.1) 50%,
+      rgba(0,0,0,0.3) 100%
+    ) 1;
+}
+
+/* Flicker animation for boot sequence */
+@keyframes flicker {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.95; }
+  25%, 75% { opacity: 0.98; }
+}
+
+.animate-flicker {
+  animation: flicker 0.15s infinite;
+}
+
+/* Text shadow for retro glow effect */
+.text-glow {
+  text-shadow: 0 0 10px currentColor, 0 0 20px currentColor;
+}
+
+/* Scanline animation */
+@keyframes scanline {
+  0% { transform: translateY(-100%); }
+  100% { transform: translateY(100vh); }
+}
+
+.animate-scanline {
+  animation: scanline 8s linear infinite;
+}
+
+/* Shake animation for OBJECTION! */
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  10%, 30%, 50%, 70%, 90% { transform: translateX(-4px); }
+  20%, 40%, 60%, 80% { transform: translateX(4px); }
+}
+
+.animate-shake {
+  animation: shake 0.5s ease-in-out;
+}
+
+/* Slam animation for text reveals */
+@keyframes slam {
+  0% { transform: scale(3); opacity: 0; }
+  50% { transform: scale(1.1); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+
+.animate-slam {
+  animation: slam 0.3s ease-out forwards;
+}
+
+/* Boot text cursor */
+@keyframes blink-cursor {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+
+.animate-cursor {
+  animation: blink-cursor 1s step-end infinite;
+}
+
+/* Retro gradient backgrounds */
+.bg-retro-gradient {
+  background: linear-gradient(
+    180deg,
+    #05060f 0%,
+    #0a0e27 30%,
+    #12162f 60%,
+    #1a1f3a 100%
+  );
+}
+
+/* Star field background */
+@keyframes twinkle {
+  0%, 100% { opacity: 0.3; }
+  50% { opacity: 1; }
+}
+
+.star {
+  position: absolute;
+  width: 2px;
+  height: 2px;
+  background: white;
+  border-radius: 50%;
+  animation: twinkle var(--duration, 3s) ease-in-out infinite;
+  animation-delay: var(--delay, 0s);
+}
+
+/* Court building SVG styling */
+.court-pillar {
+  fill: #c4b5a0;
+  stroke: #8b7355;
+  stroke-width: 1;
+}
+
+.court-steps {
+  fill: #d4c5b0;
+  stroke: #a09080;
+  stroke-width: 0.5;
 }
