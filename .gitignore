@@ -39,3 +39,12 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# data_collection pipeline artifacts
+data_collection/data/
+data_collection/scotus_training_data.zip
+data_collection/*.stdout
+__pycache__/
+
+# log files (transient run artifacts, not source)
+*.log
