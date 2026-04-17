@@ -1,0 +1,12 @@
+{
+  "roberts": "ft:gpt-4o-mini-2024-07-18:gauntlet-ai:roberts:DViDNd1F",
+  "barrett": "ft:gpt-4o-mini-2024-07-18:gauntlet-ai:barrett:DViFvmWK",
+  "thomas": "ft:gpt-4o-mini-2024-07-18:oldephraim:thomas:DVintBci",
+  "alito": "ft:gpt-4o-mini-2024-07-18:oldephraim:alito:DVjYSIsX",
+  "sotomayor": "ft:gpt-4o-mini-2024-07-18:oldephraim:sotomayor:DVin4oMp",
+  "kagan": "ft:gpt-4o-mini-2024-07-18:oldephraim:kagan:DViQ4Yf2",
+  "gorsuch": "ft:gpt-4o-mini-2024-07-18:oldephraim:gorsuch:DVk0rMWm",
+  "jackson": "ft:gpt-4o-mini-2024-07-18:oldephraim:jackson:DViYBcPj",
+  "kavanaugh": "ft:gpt-4o-mini-2024-07-18:gauntlet-ai:roberts:DViDNd1F",
+  "_kavanaugh_stopgap_note": "kavanaugh fine-tune blocked by OpenAI moderation (unsafe_file); aliased to roberts per user direction pending OpenAI appeal."
+}

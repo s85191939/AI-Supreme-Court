@@ -1,0 +1,59 @@
+
+[roberts] ----------------------------------------
+  uploading roberts_train.jsonl (4,851,022 bytes)...
+    file_id=file-9QispEPuzMxacrKegMPKv8
+  uploading roberts_eval.jsonl (470,217 bytes)...
+    file_id=file-EZhH9sTZas7hjSX2XHnpxR
+  creating fine-tune job (suffix=roberts) on gpt-4o-mini-2024-07-18
+    job_id=ftjob-PcBDEtbxMLcf56N7UtnlFpfy status=validating_files
+
+[thomas] ----------------------------------------
+  uploading thomas_train.jsonl (14,130,590 bytes)...
+    file_id=file-93NgywX83hegxmAmBstJWc
+  uploading thomas_eval.jsonl (1,545,428 bytes)...
+    file_id=file-UVW8kBtUAmkq3Ny25C3xGx
+  creating fine-tune job (suffix=thomas) on gpt-4o-mini-2024-07-18
+    job_id=ftjob-KDEWIrZgIk3G6ZwyBe3uiakW status=validating_files
+
+[alito] ----------------------------------------
+  uploading alito_train.jsonl (7,166,806 bytes)...
+    file_id=file-KW7spM2hjetscEzRPZCRjg
+  uploading alito_eval.jsonl (591,716 bytes)...
+    file_id=file-P2VeVcLBPUzLvi63kgH3fq
+  creating fine-tune job (suffix=alito) on gpt-4o-mini-2024-07-18
+    job_id=ftjob-XGu3CbdTxc0wT3uNCyWB79CO status=validating_files
+
+[sotomayor] ----------------------------------------
+  uploading sotomayor_train.jsonl (7,634,130 bytes)...
+    file_id=file-EaVoEt1QKcpJEM8cZE1R6j
+  uploading sotomayor_eval.jsonl (854,769 bytes)...
+    file_id=file-WESk4mRUaYN8FBxVf5XcCA
+  creating fine-tune job (suffix=sotomayor) on gpt-4o-mini-2024-07-18
+    job_id=ftjob-wFBeJdWviMsWAGZxWpSlazBq status=validating_files
+
+[kagan] ----------------------------------------
+  uploading kagan_train.jsonl (4,939,676 bytes)...
+    file_id=file-4fH8JPzfWLSWiJ7uiu378r
+  uploading kagan_eval.jsonl (488,835 bytes)...
+    file_id=file-QgNkJxxuWmgN3B1ykA9WjR
+  creating fine-tune job (suffix=kagan) on gpt-4o-mini-2024-07-18
+    job_id=ftjob-QQX3XlJSuwYnO3XlltgbqBPe status=validating_files
+
+[gorsuch] ----------------------------------------
+  uploading gorsuch_train.jsonl (7,113,760 bytes)...
+    file_id=file-GER5XLqGxTiDoqTFaps1o8
+  uploading gorsuch_eval.jsonl (704,510 bytes)...
+    file_id=file-9P6UUghhwE5KEtC1NJmPFD
+  creating fine-tune job (suffix=gorsuch) on gpt-4o-mini-2024-07-18
+Traceback (most recent call last):
+  File "/Users/a8garber/Projects/Gauntlet/Capstone/AI-Supreme-Court/data_collection/launch_ft.py", line 76, in <module>
+    main()
+  File "/Users/a8garber/Projects/Gauntlet/Capstone/AI-Supreme-Court/data_collection/launch_ft.py", line 56, in main
+    job = client.fine_tuning.jobs.create(
+  File "/Users/a8garber/.pyenv/versions/3.10.13/lib/python3.10/site-packages/openai/resources/fine_tuning/jobs/jobs.py", line 161, in create
+    return self._post(
+  File "/Users/a8garber/.pyenv/versions/3.10.13/lib/python3.10/site-packages/openai/_base_client.py", line 1314, in post
+    return cast(ResponseT, self.request(cast_to, opts, stream=stream, stream_cls=stream_cls))
+  File "/Users/a8garber/.pyenv/versions/3.10.13/lib/python3.10/site-packages/openai/_base_client.py", line 1087, in request
+    raise self._make_status_error_from_response(err.response) from None
+openai.RateLimitError: Error code: 429 - {'error': {'message': "This fine-tune request has been rate-limited. Your organization has reached the maximum of 5 active requests (0 running, 5 pending) for the model 'gpt-4o-mini-2024-07-18'.", 'type': 'invalid_request_error', 'param': None, 'code': 'rate_limit_exceeded'}}

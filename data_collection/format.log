@@ -1,0 +1,72 @@
+Loading opinions...
+Loaded 1776 opinions
+
+Formatting for fine-tuning...
+  After word count filter (200-50000): 1733/1776
+  Selected 1733 opinions for training
+
+  Justice         Type                      Count Priority
+  -------------------------------------------------------
+  alito           concurrence                  25     0.95
+  alito           concurrence_in_judgment      16     0.50
+  alito           concurrence_in_part_and_dissent     6     0.50
+  alito           dissent                      61     1.00
+  alito           majority                     82     0.60
+  barrett         concurrence                  21     0.95
+  barrett         concurrence_in_judgment       2     0.50
+  barrett         concurrence_in_part           7     0.90
+  barrett         concurrence_in_part_and_dissent     3     0.50
+  barrett         dissent                      23     1.00
+  barrett         majority                     53     0.60
+  gorsuch         concurrence                  46     0.95
+  gorsuch         concurrence_in_judgment      21     0.50
+  gorsuch         concurrence_in_part           9     0.90
+  gorsuch         concurrence_in_part_and_dissent     7     0.50
+  gorsuch         dissent                      64     1.00
+  gorsuch         majority                     75     0.60
+  jackson         concurrence                  39     0.95
+  jackson         concurrence_in_judgment       7     0.50
+  jackson         concurrence_in_part_and_dissent     1     0.50
+  jackson         dissent                      52     1.00
+  jackson         majority                     31     0.60
+  kagan           concurrence                   6     0.95
+  kagan           concurrence_in_judgment       3     0.50
+  kagan           concurrence_in_part           1     0.90
+  kagan           dissent                      41     1.00
+  kagan           majority                     87     0.60
+  kavanaugh       concurrence                  48     0.95
+  kavanaugh       concurrence_in_judgment       9     0.50
+  kavanaugh       concurrence_in_part           1     0.90
+  kavanaugh       concurrence_in_part_and_dissent     5     0.50
+  kavanaugh       dissent                      24     1.00
+  kavanaugh       majority                     71     0.60
+  roberts         concurrence                   3     0.95
+  roberts         concurrence_in_judgment       4     0.50
+  roberts         concurrence_in_part           1     0.90
+  roberts         concurrence_in_part_and_dissent     5     0.50
+  roberts         dissent                       7     1.00
+  roberts         majority                     98     0.60
+  sotomayor       concurrence                  35     0.95
+  sotomayor       concurrence_in_judgment      15     0.50
+  sotomayor       concurrence_in_part           3     0.90
+  sotomayor       concurrence_in_part_and_dissent    14     0.50
+  sotomayor       dissent                      90     1.00
+  sotomayor       majority                     94     0.60
+  thomas          concurrence                 101     0.95
+  thomas          concurrence_in_judgment      21     0.50
+  thomas          concurrence_in_part           5     0.90
+  thomas          concurrence_in_part_and_dissent     8     0.50
+  thomas          dissent                      80     1.00
+  thomas          majority                    202     0.60
+
+  ✅ Training set: 1559 examples → data/training/train.jsonl
+  ✅ Eval set:     174 examples → data/training/eval.jsonl
+  📂 kavanaugh: 142 train / 16 eval
+  📂 sotomayor: 225 train / 26 eval
+  📂 gorsuch: 199 train / 23 eval
+  📂 roberts: 106 train / 12 eval
+  📂 barrett: 98 train / 11 eval
+  📂 thomas: 375 train / 42 eval
+  📂 kagan: 124 train / 14 eval
+  📂 alito: 171 train / 19 eval
+  📂 jackson: 117 train / 13 eval

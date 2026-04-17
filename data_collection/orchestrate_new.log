@@ -1,0 +1,200 @@
+[13:25:34] starting with API key ...0PQA (len=164)
+[13:25:34] [thomas] uploading train (14,130,590 bytes)
+[13:25:39] [thomas] uploading eval (1,545,428 bytes)
+[13:25:40] [alito] uploading train (7,166,806 bytes)
+[13:25:43] [alito] uploading eval (591,716 bytes)
+[13:25:44] [sotomayor] uploading train (7,634,130 bytes)
+[13:25:47] [sotomayor] uploading eval (854,769 bytes)
+[13:25:49] [kagan] uploading train (4,939,676 bytes)
+[13:25:51] [kagan] uploading eval (488,835 bytes)
+[13:25:52] [gorsuch] uploading train (7,113,760 bytes)
+[13:25:54] [gorsuch] uploading eval (704,510 bytes)
+[13:25:55] [kavanaugh] uploading train (4,838,896 bytes)
+[13:25:57] [kavanaugh] uploading eval (675,172 bytes)
+[13:25:58] [jackson] uploading train (3,992,410 bytes)
+[13:26:01] [jackson] uploading eval (269,837 bytes)
+[13:26:02] initial summary: thomas=queued alito=queued sotomayor=queued kagan=queued gorsuch=queued kavanaugh=queued jackson=queued
+[13:26:06] [thomas] launched job_id=ftjob-yERb0sisFnLnQlfWEJt6684n status=validating_files
+[13:26:09] [alito] launched job_id=ftjob-QDB1oQevautJptP59TOv22KL status=validating_files
+[13:26:12] [sotomayor] launched job_id=ftjob-KarqszGdbugcBb6UNEkoPnZo status=validating_files
+[13:26:13] [kagan] launched job_id=ftjob-iTG3uQQcPsnfmSX0Jf0yofBq status=validating_files
+[13:26:15] [gorsuch] launched job_id=ftjob-6T5UuulPaqPGwKJvzIYhu3yO status=validating_files
+[13:26:21] [kavanaugh] rate-limited: This fine-tune request has been rate-limited. Your organization has reached the maximum of 5 active requests (0 running, 5 pending) for the model 'gpt-4o-mini-2024-07-18'.
+[13:26:21] tick 1: thomas=validating_files alito=validating_files sotomayor=validating_files kagan=validating_files gorsuch=validating_files kavanaugh=queued jackson=queued
+[13:27:29] [kavanaugh] rate-limited: This fine-tune request has been rate-limited. Your organization has reached the maximum of 5 active requests (0 running, 5 pending) for the model 'gpt-4o-mini-2024-07-18'.
+[13:27:29] tick 2: thomas=validating_files alito=validating_files sotomayor=validating_files kagan=validating_files gorsuch=validating_files kavanaugh=queued jackson=queued
+[13:28:30] [kagan] validating_files -> running
+[13:28:31] [gorsuch] validating_files -> running
+[13:28:34] [kavanaugh] rate-limited: This fine-tune request has been rate-limited. Your organization has reached the maximum of 5 active requests (2 running, 3 pending) for the model 'gpt-4o-mini-2024-07-18'.
+[13:28:34] tick 3: thomas=validating_files alito=validating_files sotomayor=validating_files kagan=running gorsuch=running kavanaugh=queued jackson=queued
+[13:29:35] [thomas] validating_files -> failed
+[13:29:35] [alito] validating_files -> running
+[13:29:35] [sotomayor] validating_files -> failed
+[13:29:37] [kavanaugh] launched job_id=ftjob-AStCSxqEDNH3knVrKh0UkIlL status=validating_files
+[13:29:38] [jackson] launched job_id=ftjob-V0CH6o7ZhhFbmNLqDnVs23b5 status=validating_files
+[13:29:38] tick 4: thomas=failed alito=running sotomayor=failed kagan=running gorsuch=running kavanaugh=validating_files jackson=validating_files
+[13:30:40] tick 5: thomas=failed alito=running sotomayor=failed kagan=running gorsuch=running kavanaugh=validating_files jackson=validating_files
+[13:31:42] tick 6: thomas=failed alito=running sotomayor=failed kagan=running gorsuch=running kavanaugh=validating_files jackson=validating_files
+[13:32:44] [jackson] validating_files -> failed
+[13:32:44] tick 7: thomas=failed alito=running sotomayor=failed kagan=running gorsuch=running kavanaugh=validating_files jackson=failed
+[13:33:46] [kavanaugh] validating_files -> failed
+[13:33:46] tick 8: thomas=failed alito=running sotomayor=failed kagan=running gorsuch=running kavanaugh=failed jackson=failed
+[13:34:47] tick 9: thomas=failed alito=running sotomayor=failed kagan=running gorsuch=running kavanaugh=failed jackson=failed
+[13:36:10] starting with API key ...0PQA (len=164)
+[13:36:10] initial summary: thomas=queued alito=running sotomayor=failed kagan=running gorsuch=running kavanaugh=failed jackson=queued
+[13:36:13] [thomas] launched job_id=ftjob-WG08dUGk1UyDhizeeqUcKgLF status=validating_files
+[13:36:14] [jackson] launched job_id=ftjob-iMjFTdmXlejvigY6U8PipnAS status=validating_files
+[13:36:14] tick 1: thomas=validating_files alito=running sotomayor=failed kagan=running gorsuch=running kavanaugh=failed jackson=validating_files
+[13:37:15] [thomas] validating_files -> running
+[13:37:16] [jackson] validating_files -> running
+[13:37:16] tick 2: thomas=running alito=running sotomayor=failed kagan=running gorsuch=running kavanaugh=failed jackson=running
+[13:38:18] tick 3: thomas=running alito=running sotomayor=failed kagan=running gorsuch=running kavanaugh=failed jackson=running
+[13:38:47] starting with API key ...0PQA (len=164)
+[13:38:47] initial summary: thomas=running alito=running sotomayor=queued kagan=running gorsuch=running kavanaugh=failed jackson=running
+[13:38:56] [sotomayor] rate-limited: This fine-tune request has been rate-limited. Your organization has reached the maximum of 5 active requests (5 running, 0 pending) for the model 'gpt-4o-mini-2024-07-18'.
+[13:38:56] tick 1: thomas=running alito=running sotomayor=queued kagan=running gorsuch=running kavanaugh=failed jackson=running
+[13:40:02] [sotomayor] rate-limited: This fine-tune request has been rate-limited. Your organization has reached the maximum of 5 active requests (5 running, 0 pending) for the model 'gpt-4o-mini-2024-07-18'.
+[13:40:02] tick 2: thomas=running alito=running sotomayor=queued kagan=running gorsuch=running kavanaugh=failed jackson=running
+[13:41:08] [sotomayor] rate-limited: This fine-tune request has been rate-limited. Your organization has reached the maximum of 5 active requests (5 running, 0 pending) for the model 'gpt-4o-mini-2024-07-18'.
+[13:41:08] tick 3: thomas=running alito=running sotomayor=queued kagan=running gorsuch=running kavanaugh=failed jackson=running
+[13:42:11] [sotomayor] launched job_id=ftjob-V0r01LKaB8I0GU6ZAdS36cv1 status=validating_files
+[13:42:11] tick 4: thomas=running alito=running sotomayor=validating_files kagan=running gorsuch=running kavanaugh=failed jackson=running
+[13:43:13] [sotomayor] validating_files -> running
+[13:43:14] tick 5: thomas=running alito=running sotomayor=running kagan=running gorsuch=running kavanaugh=failed jackson=running
+[13:44:16] tick 6: thomas=running alito=running sotomayor=running kagan=running gorsuch=running kavanaugh=failed jackson=running
+[13:45:11] starting with API key ...0PQA (len=164)
+[13:45:11] initial summary: thomas=running alito=running sotomayor=running kagan=running gorsuch=running kavanaugh=failed jackson=running
+[13:45:14] tick 1: thomas=running alito=running sotomayor=running kagan=running gorsuch=running kavanaugh=failed jackson=running
+[13:46:38] starting with API key ...0PQA (len=164)
+[13:46:38] initial summary: thomas=running alito=running sotomayor=running kagan=running gorsuch=running kavanaugh=queued jackson=running
+[13:46:47] [kavanaugh] rate-limited: This fine-tune request has been rate-limited. Your organization has reached the maximum of 5 active requests (5 running, 0 pending) for the model 'gpt-4o-mini-2024-07-18'.
+[13:46:47] tick 1: thomas=running alito=running sotomayor=running kagan=running gorsuch=running kavanaugh=queued jackson=running
+[13:47:53] [kavanaugh] rate-limited: This fine-tune request has been rate-limited. Your organization has reached the maximum of 5 active requests (5 running, 0 pending) for the model 'gpt-4o-mini-2024-07-18'.
+[13:47:53] tick 2: thomas=running alito=running sotomayor=running kagan=running gorsuch=running kavanaugh=queued jackson=running
+[13:48:59] [kavanaugh] rate-limited: This fine-tune request has been rate-limited. Your organization has reached the maximum of 5 active requests (5 running, 0 pending) for the model 'gpt-4o-mini-2024-07-18'.
+[13:48:59] tick 3: thomas=running alito=running sotomayor=running kagan=running gorsuch=running kavanaugh=queued jackson=running
+[13:50:03] [kavanaugh] launched job_id=ftjob-PgNNPKZ5CeSXuI2CgLsaukTQ status=validating_files
+[13:50:03] tick 4: thomas=running alito=running sotomayor=running kagan=running gorsuch=running kavanaugh=validating_files jackson=running
+[13:51:06] tick 5: thomas=running alito=running sotomayor=running kagan=running gorsuch=running kavanaugh=validating_files jackson=running
+[13:52:08] tick 6: thomas=running alito=running sotomayor=running kagan=running gorsuch=running kavanaugh=validating_files jackson=running
+[13:53:11] [kavanaugh] validating_files -> failed
+[13:53:11] tick 7: thomas=running alito=running sotomayor=running kagan=running gorsuch=running kavanaugh=failed jackson=running
+[13:54:13] [kagan] running -> succeeded trained_tokens=3,434,559 model=ft:gpt-4o-mini-2024-07-18:oldephraim:kagan:DViQ4Yf2
+[13:54:14] tick 8: thomas=running alito=running sotomayor=running kagan=succeeded gorsuch=running kavanaugh=failed jackson=running
+[13:55:16] tick 9: thomas=running alito=running sotomayor=running kagan=succeeded gorsuch=running kavanaugh=failed jackson=running
+[13:56:18] tick 10: thomas=running alito=running sotomayor=running kagan=succeeded gorsuch=running kavanaugh=failed jackson=running
+[13:57:20] tick 11: thomas=running alito=running sotomayor=running kagan=succeeded gorsuch=running kavanaugh=failed jackson=running
+[13:58:22] tick 12: thomas=running alito=running sotomayor=running kagan=succeeded gorsuch=running kavanaugh=failed jackson=running
+[13:59:24] tick 13: thomas=running alito=running sotomayor=running kagan=succeeded gorsuch=running kavanaugh=failed jackson=running
+[14:00:45] starting with API key ...0PQA (len=164)
+[14:00:45] initial summary: thomas=running alito=running sotomayor=running kagan=succeeded gorsuch=running kavanaugh=queued jackson=running
+[14:00:50] [kavanaugh] launched job_id=ftjob-tJfEkx5IXS6YgX9whcyGNcSP status=validating_files
+[14:00:50] tick 1: thomas=running alito=running sotomayor=running kagan=succeeded gorsuch=running kavanaugh=validating_files jackson=running
+[14:01:53] tick 2: thomas=running alito=running sotomayor=running kagan=succeeded gorsuch=running kavanaugh=validating_files jackson=running
+[14:02:56] [jackson] running -> succeeded trained_tokens=2,744,391 model=ft:gpt-4o-mini-2024-07-18:oldephraim:jackson:DViYBcPj
+[14:02:56] tick 3: thomas=running alito=running sotomayor=running kagan=succeeded gorsuch=running kavanaugh=validating_files jackson=succeeded
+[14:03:57] tick 4: thomas=running alito=running sotomayor=running kagan=succeeded gorsuch=running kavanaugh=validating_files jackson=succeeded
+[14:05:00] [kavanaugh] validating_files -> failed
+[14:05:00] tick 5: thomas=running alito=running sotomayor=running kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:06:01] tick 6: thomas=running alito=running sotomayor=running kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:07:03] tick 7: thomas=running alito=running sotomayor=running kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:08:05] tick 8: thomas=running alito=running sotomayor=running kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:09:07] tick 9: thomas=running alito=running sotomayor=running kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:10:09] tick 10: thomas=running alito=running sotomayor=running kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:11:11] tick 11: thomas=running alito=running sotomayor=running kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:12:05] starting with API key ...0PQA (len=164)
+[14:12:05] initial summary: thomas=running alito=running sotomayor=running kagan=succeeded gorsuch=running kavanaugh=queued jackson=succeeded
+[14:12:10] [kavanaugh] launched job_id=ftjob-tNbgcqlrRZ5qSwNaVIungGjd status=validating_files
+[14:12:10] tick 1: thomas=running alito=running sotomayor=running kagan=succeeded gorsuch=running kavanaugh=validating_files jackson=succeeded
+[14:13:12] tick 2: thomas=running alito=running sotomayor=running kagan=succeeded gorsuch=running kavanaugh=validating_files jackson=succeeded
+[14:14:14] tick 3: thomas=running alito=running sotomayor=running kagan=succeeded gorsuch=running kavanaugh=validating_files jackson=succeeded
+[14:15:16] [kavanaugh] validating_files -> failed
+[14:15:16] tick 4: thomas=running alito=running sotomayor=running kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:16:18] tick 5: thomas=running alito=running sotomayor=running kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:17:19] tick 6: thomas=running alito=running sotomayor=running kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:18:21] [sotomayor] running -> succeeded trained_tokens=5,275,167 model=ft:gpt-4o-mini-2024-07-18:oldephraim:sotomayor:DVin4oMp
+[14:18:21] tick 7: thomas=running alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:19:22] [thomas] running -> succeeded trained_tokens=9,765,807 model=ft:gpt-4o-mini-2024-07-18:oldephraim:thomas:DVintBci
+[14:19:22] tick 8: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:20:23] tick 9: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:21:25] tick 10: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:22:40] starting with API key ...0PQA (len=164)
+[14:22:40] initial summary: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=queued jackson=succeeded
+[14:22:43] [kavanaugh] launched job_id=ftjob-6NcYQObPZFgfXTRC6iXJ8sHl status=validating_files
+[14:22:43] tick 1: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=validating_files jackson=succeeded
+[14:23:45] tick 2: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=validating_files jackson=succeeded
+[14:24:46] [kavanaugh] validating_files -> failed
+[14:24:46] tick 3: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:25:47] tick 4: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:26:48] tick 5: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:27:49] tick 6: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:28:50] tick 7: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:29:51] tick 8: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:30:52] tick 9: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:31:53] tick 10: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:32:54] tick 11: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:33:55] tick 12: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:34:56] tick 13: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:35:57] tick 14: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:36:58] tick 15: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:37:59] tick 16: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:39:00] tick 17: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:40:01] tick 18: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:41:02] tick 19: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:42:03] tick 20: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:43:04] tick 21: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:44:06] tick 22: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:45:07] tick 23: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:46:08] tick 24: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:47:09] tick 25: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:48:10] tick 26: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:49:11] tick 27: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:50:12] tick 28: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:51:13] tick 29: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:52:14] tick 30: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:53:15] tick 31: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:54:16] tick 32: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:55:17] tick 33: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:56:18] tick 34: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:57:19] tick 35: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:58:20] tick 36: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[14:59:21] tick 37: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:00:22] tick 38: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:01:23] tick 39: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:02:24] tick 40: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:03:25] tick 41: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:04:26] tick 42: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:05:27] tick 43: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:06:29] tick 44: thomas=succeeded alito=running sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:07:29] [alito] running -> succeeded trained_tokens=5,022,693 model=ft:gpt-4o-mini-2024-07-18:oldephraim:alito:DVjYSIsX
+[15:07:30] tick 45: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:08:30] tick 46: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:09:31] tick 47: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:10:31] tick 48: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:11:32] tick 49: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:12:32] tick 50: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:13:33] tick 51: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:14:34] tick 52: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:15:34] tick 53: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:16:35] tick 54: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:17:35] tick 55: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:18:36] tick 56: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:19:37] tick 57: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:20:37] tick 58: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:21:38] tick 59: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:22:38] tick 60: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:23:39] tick 61: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:24:42] tick 62: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:25:43] tick 63: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:26:43] tick 64: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:27:44] tick 65: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:28:44] tick 66: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:29:45] tick 67: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:30:46] tick 68: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:31:46] tick 69: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:32:47] tick 70: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:33:47] tick 71: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:34:48] tick 72: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=running kavanaugh=failed jackson=succeeded
+[15:35:48] [gorsuch] running -> succeeded trained_tokens=4,998,654 model=ft:gpt-4o-mini-2024-07-18:oldephraim:gorsuch:DVk0rMWm
+[15:35:48] tick 73: thomas=succeeded alito=succeeded sotomayor=succeeded kagan=succeeded gorsuch=succeeded kavanaugh=failed jackson=succeeded
+[15:35:48] ALL DONE (new project)

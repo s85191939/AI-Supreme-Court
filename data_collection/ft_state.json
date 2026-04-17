@@ -1,0 +1,76 @@
+{
+  "roberts": {
+    "train_file_id": "file-9QispEPuzMxacrKegMPKv8",
+    "eval_file_id": "file-EZhH9sTZas7hjSX2XHnpxR",
+    "job_id": "ftjob-PcBDEtbxMLcf56N7UtnlFpfy",
+    "status": "succeeded",
+    "created_at": 1776449646,
+    "fine_tuned_model": "ft:gpt-4o-mini-2024-07-18:gauntlet-ai:roberts:DViDNd1F",
+    "trained_tokens": 3363867
+  },
+  "thomas": {
+    "train_file_id": "file-93NgywX83hegxmAmBstJWc",
+    "eval_file_id": "file-UVW8kBtUAmkq3Ny25C3xGx",
+    "job_id": "ftjob-KDEWIrZgIk3G6ZwyBe3uiakW",
+    "status": "failed",
+    "created_at": 1776449656,
+    "error": "Error(code='exceeded_quota', message='Creating this fine-tuning job would exceed your hard limit, please check your plan and billing details.                     Cost of job ftjob-KDEWIrZgIk3G6ZwyBe3uiakW: USD 29.30. Quota remaining for your project proj_V138fXw6Ee2IMM82QfEIpzVW: USD 20.00.', param=None)"
+  },
+  "alito": {
+    "train_file_id": "file-KW7spM2hjetscEzRPZCRjg",
+    "eval_file_id": "file-P2VeVcLBPUzLvi63kgH3fq",
+    "job_id": "ftjob-XGu3CbdTxc0wT3uNCyWB79CO",
+    "status": "failed",
+    "created_at": 1776449661,
+    "error": "Error(code='exceeded_quota', message='Creating this fine-tuning job would exceed your hard limit, please check your plan and billing details.                     Cost of job ftjob-XGu3CbdTxc0wT3uNCyWB79CO: USD 15.07. Quota remaining for your project proj_V138fXw6Ee2IMM82QfEIpzVW: USD 20.00.', param=None)"
+  },
+  "sotomayor": {
+    "train_file_id": "file-EaVoEt1QKcpJEM8cZE1R6j",
+    "eval_file_id": "file-WESk4mRUaYN8FBxVf5XcCA",
+    "job_id": "ftjob-wFBeJdWviMsWAGZxWpSlazBq",
+    "status": "failed",
+    "created_at": 1776449666,
+    "error": "Error(code='exceeded_quota', message='Creating this fine-tuning job would exceed your hard limit, please check your plan and billing details.                     Cost of job ftjob-wFBeJdWviMsWAGZxWpSlazBq: USD 15.83. Quota remaining for your project proj_V138fXw6Ee2IMM82QfEIpzVW: USD 20.00.', param=None)"
+  },
+  "kagan": {
+    "train_file_id": "file-4fH8JPzfWLSWiJ7uiu378r",
+    "eval_file_id": "file-QgNkJxxuWmgN3B1ykA9WjR",
+    "job_id": "ftjob-QQX3XlJSuwYnO3XlltgbqBPe",
+    "status": "failed",
+    "created_at": 1776449672,
+    "error": "Error(code='exceeded_quota', message='Creating this fine-tuning job would exceed your hard limit, please check your plan and billing details.                     Cost of job ftjob-QQX3XlJSuwYnO3XlltgbqBPe: USD 10.30. Quota remaining for your project proj_V138fXw6Ee2IMM82QfEIpzVW: USD 20.00.', param=None)"
+  },
+  "gorsuch": {
+    "train_file_id": "file-GER5XLqGxTiDoqTFaps1o8",
+    "eval_file_id": "file-9P6UUghhwE5KEtC1NJmPFD",
+    "job_id": "ftjob-QcrV8GWSsBs0EMNgTnjU2QvG",
+    "status": "failed",
+    "created_at": 1776449823,
+    "error": "Error(code='exceeded_quota', message='Creating this fine-tuning job would exceed your hard limit, please check your plan and billing details.                     Cost of job ftjob-QcrV8GWSsBs0EMNgTnjU2QvG: USD 15.00. Quota remaining for your project proj_V138fXw6Ee2IMM82QfEIpzVW: USD 20.00.', param=None)"
+  },
+  "kavanaugh": {
+    "train_file_id": "file-Uahz8We5FXQN4vF29f2zL5",
+    "eval_file_id": "file-DUfe6gsuhzyhuVcBBZz8cw",
+    "job_id": "ftjob-01iSQfIUjm6CjIuVU8ez5wLs",
+    "status": "failed",
+    "created_at": 1776449825,
+    "error": "Error(code='unsafe_file', message=\"The job failed due to an unsafe training file. This training file was blocked by our moderation system because it contains too many examples that violate OpenAI's usage policies, or because it attempts to create model outputs that violate OpenAI's usage policies.\", param='training_file')"
+  },
+  "barrett": {
+    "train_file_id": "file-PYQu7EMi6C3YbxmXgixdCM",
+    "eval_file_id": "file-N7wzSAXxauhEua6mpuUi6W",
+    "job_id": "ftjob-ZKInAIjDWMZJciIFEZInVBYz",
+    "status": "succeeded",
+    "created_at": 1776449826,
+    "fine_tuned_model": "ft:gpt-4o-mini-2024-07-18:gauntlet-ai:barrett:DViFvmWK",
+    "trained_tokens": 2308584
+  },
+  "jackson": {
+    "train_file_id": "file-4Gh4irqLgdNdNhQjFkS584",
+    "eval_file_id": "file-M2JDfhK2SwEyKEbg5yrybr",
+    "job_id": "ftjob-utPl45ydg23XiG6JB5GiBbrW",
+    "status": "failed",
+    "created_at": 1776449895,
+    "error": "Error(code='exceeded_quota', message='Creating this fine-tuning job would exceed your hard limit, please check your plan and billing details.                     Cost of job ftjob-utPl45ydg23XiG6JB5GiBbrW: USD 8.23. Quota remaining for your project proj_V138fXw6Ee2IMM82QfEIpzVW: USD 20.00.', param=None)"
+  }
+}

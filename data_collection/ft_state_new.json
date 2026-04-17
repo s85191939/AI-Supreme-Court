@@ -1,0 +1,64 @@
+{
+  "thomas": {
+    "train_file_id": "file-U2a4c378kLLS1Fo7HotkCg",
+    "eval_file_id": "file-CRJaHa2jvRvxQ4V5UEucMM",
+    "job_id": "ftjob-WG08dUGk1UyDhizeeqUcKgLF",
+    "status": "succeeded",
+    "created_at": 1776450973,
+    "fine_tuned_model": "ft:gpt-4o-mini-2024-07-18:oldephraim:thomas:DVintBci",
+    "trained_tokens": 9765807
+  },
+  "alito": {
+    "train_file_id": "file-HdJo5ePc2PHgwL5zy4ywUJ",
+    "eval_file_id": "file-YU9otBZ6qdPZFgzBLDS3dA",
+    "job_id": "ftjob-QDB1oQevautJptP59TOv22KL",
+    "status": "succeeded",
+    "created_at": 1776450369,
+    "fine_tuned_model": "ft:gpt-4o-mini-2024-07-18:oldephraim:alito:DVjYSIsX",
+    "trained_tokens": 5022693
+  },
+  "sotomayor": {
+    "train_file_id": "file-4qxLwqKZKdLkLEiDbZmFck",
+    "eval_file_id": "file-HcPvdgBfaKHnEdHHJHF3GN",
+    "job_id": "ftjob-V0r01LKaB8I0GU6ZAdS36cv1",
+    "status": "succeeded",
+    "created_at": 1776451331,
+    "fine_tuned_model": "ft:gpt-4o-mini-2024-07-18:oldephraim:sotomayor:DVin4oMp",
+    "trained_tokens": 5275167
+  },
+  "kagan": {
+    "train_file_id": "file-PJWAL8TLVdHJRXk2VVAdVP",
+    "eval_file_id": "file-Rz3hvECTeMUbQV3rinNjtF",
+    "job_id": "ftjob-iTG3uQQcPsnfmSX0Jf0yofBq",
+    "status": "succeeded",
+    "created_at": 1776450373,
+    "fine_tuned_model": "ft:gpt-4o-mini-2024-07-18:oldephraim:kagan:DViQ4Yf2",
+    "trained_tokens": 3434559
+  },
+  "gorsuch": {
+    "train_file_id": "file-MkEAX4SRPkGAuJpF1fzYfe",
+    "eval_file_id": "file-AnFTVLqHwfkWPSVkfi8FKL",
+    "job_id": "ftjob-6T5UuulPaqPGwKJvzIYhu3yO",
+    "status": "succeeded",
+    "created_at": 1776450375,
+    "fine_tuned_model": "ft:gpt-4o-mini-2024-07-18:oldephraim:gorsuch:DVk0rMWm",
+    "trained_tokens": 4998654
+  },
+  "kavanaugh": {
+    "train_file_id": "file-SumwiguEu5CMZsBYjfD6kC",
+    "eval_file_id": "file-HUTPUmsm5kX1AVVHPF1D7M",
+    "job_id": "ftjob-6NcYQObPZFgfXTRC6iXJ8sHl",
+    "status": "failed",
+    "created_at": 1776453763,
+    "error": "Error(code='unsafe_file', message=\"The job failed due to an unsafe training file. This training file was blocked by our moderation system because it contains too many examples that violate OpenAI's usage policies, or because it attempts to create model outputs that violate OpenAI's usage policies.\", param='training_file')"
+  },
+  "jackson": {
+    "train_file_id": "file-TGs5H4D5AdCHSHwWRVYFH4",
+    "eval_file_id": "file-FBQeudGrTDESYeQcXWaR9z",
+    "job_id": "ftjob-iMjFTdmXlejvigY6U8PipnAS",
+    "status": "succeeded",
+    "created_at": 1776450974,
+    "fine_tuned_model": "ft:gpt-4o-mini-2024-07-18:oldephraim:jackson:DViYBcPj",
+    "trained_tokens": 2744391
+  }
+}

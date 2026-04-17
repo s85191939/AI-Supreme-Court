@@ -1,0 +1,168 @@
+=== kavanaugh_train ===
+  [train #1] moderating (21,064 chars)... ok
+  [train #2] moderating (39,513 chars)... ok
+  [train #3] moderating (28,382 chars)... ok
+  [train #4] moderating (27,423 chars)... ok
+  [train #5] moderating (33,025 chars)... ok
+  [train #6] moderating (27,708 chars)... ok
+  [train #7] moderating (39,512 chars)... ok
+  [train #8] moderating (108,918 chars)... ok
+  [train #9] moderating (9,092 chars)... ok
+  [train #10] moderating (43,325 chars)... ok
+  [train #11] moderating (2,960 chars)... ok
+  [train #12] moderating (1,996 chars)... ok
+  [train #13] moderating (41,179 chars)... ok
+  [train #14] moderating (20,869 chars)... ok
+  [train #15] moderating (14,146 chars)... ok
+  [train #16] moderating (85,285 chars)... ok
+  [train #17] moderating (25,679 chars)... ok
+  [train #18] moderating (25,073 chars)... ok
+  [train #19] moderating (22,266 chars)... ok
+  [train #20] moderating (22,214 chars)... ok
+  [train #21] moderating (10,233 chars)... ok
+  [train #22] moderating (43,061 chars)... ok
+  [train #23] moderating (22,214 chars)... ok
+  [train #24] moderating (22,214 chars)... ok
+  [train #25] moderating (38,746 chars)... ok
+  [train #26] moderating (11,411 chars)... ok
+  [train #27] moderating (104,343 chars)... ok
+  [train #28] moderating (38,128 chars)... ok
+  [train #29] moderating (4,513 chars)... ok
+  [train #30] moderating (38,128 chars)... ok
+  [train #31] moderating (43,788 chars)... ok
+  [train #32] moderating (104,343 chars)... ok
+  [train #33] moderating (21,873 chars)... ok
+  [train #34] moderating (8,999 chars)... ok
+  [train #35] moderating (22,214 chars)... ok
+  [train #36] moderating (11,446 chars)... FLAGGED: ['violence']
+  [train #37] moderating (104,343 chars)... ok
+  [train #38] moderating (45,108 chars)... ok
+  [train #39] moderating (42,963 chars)... ok
+  [train #40] moderating (23,382 chars)... ok
+  [train #41] moderating (20,120 chars)... ok
+  [train #42] moderating (2,782 chars)... ok
+  [train #43] moderating (19,746 chars)... ok
+  [train #44] moderating (124,099 chars)... ok
+  [train #45] moderating (14,313 chars)... ok
+  [train #46] moderating (79,165 chars)... ok
+  [train #47] moderating (15,796 chars)... ok
+  [train #48] moderating (15,796 chars)... ok
+  [train #49] moderating (59,444 chars)... ok
+  [train #50] moderating (46,729 chars)... ok
+  [train #51] moderating (17,218 chars)... ok
+  [train #52] moderating (26,129 chars)... ok
+  [train #53] moderating (18,375 chars)... ok
+  [train #54] moderating (47,976 chars)... ok
+  [train #55] moderating (18,888 chars)... ok
+  [train #56] moderating (11,109 chars)... FLAGGED: ['violence']
+  [train #57] moderating (33,023 chars)... ok
+  [train #58] moderating (81,734 chars)... ok
+  [train #59] moderating (31,341 chars)... ok
+  [train #60] moderating (25,851 chars)... ok
+  [train #61] moderating (43,325 chars)... ok
+  [train #62] moderating (15,379 chars)... ok
+  [train #63] moderating (19,166 chars)... ok
+  [train #64] moderating (28,455 chars)... ok
+  [train #65] moderating (42,221 chars)... ok
+  [train #66] moderating (56,668 chars)... ok
+  [train #67] moderating (2,092 chars)... ok
+  [train #68] moderating (50,691 chars)... ok
+  [train #69] moderating (38,128 chars)... ok
+  [train #70] moderating (9,877 chars)... ok
+  [train #71] moderating (47,014 chars)... ok
+  [train #72] moderating (24,499 chars)... ok
+  [train #73] moderating (11,684 chars)... FLAGGED: ['violence']
+  [train #74] moderating (3,645 chars)... ok
+  [train #75] moderating (16,220 chars)... ok
+  [train #76] moderating (36,725 chars)... ok
+  [train #77] moderating (4,207 chars)... ok
+  [train #78] moderating (11,411 chars)... ok
+  [train #79] moderating (8,999 chars)... ok
+  [train #80] moderating (16,377 chars)... ok
+  [train #81] moderating (28,088 chars)... ok
+  [train #82] moderating (29,511 chars)... ok
+  [train #83] moderating (50,173 chars)... ok
+  [train #84] moderating (19,698 chars)... ok
+  [train #85] moderating (11,684 chars)... FLAGGED: ['violence']
+  [train #86] moderating (13,238 chars)... ok
+  [train #87] moderating (15,796 chars)... ok
+  [train #88] moderating (44,832 chars)... ok
+  [train #89] moderating (25,847 chars)... ok
+  [train #90] moderating (44,120 chars)... FLAGGED: ['violence']
+  [train #91] moderating (41,179 chars)... ok
+  [train #92] moderating (50,214 chars)... ok
+  [train #93] moderating (18,177 chars)... ok
+  [train #94] moderating (2,893 chars)... ok
+  [train #95] moderating (9,008 chars)... ok
+  [train #96] moderating (33,024 chars)... ok
+  [train #97] moderating (7,424 chars)... ok
+  [train #98] moderating (5,431 chars)... ok
+  [train #99] moderating (8,714 chars)... ok
+  [train #100] moderating (35,787 chars)... ok
+  [train #101] moderating (25,457 chars)... ok
+  [train #102] moderating (44,197 chars)... ok
+  [train #103] moderating (2,960 chars)... ok
+  [train #104] moderating (5,050 chars)... ok
+  [train #105] moderating (12,666 chars)... FLAGGED: ['violence']
+  [train #106] moderating (5,389 chars)... ok
+  [train #107] moderating (5,637 chars)... ok
+  [train #108] moderating (35,089 chars)... ok
+  [train #109] moderating (8,262 chars)... ok
+  [train #110] moderating (53,547 chars)... FLAGGED: ['violence']
+  [train #111] moderating (51,049 chars)... FLAGGED: ['violence']
+  [train #112] moderating (10,233 chars)... ok
+  [train #113] moderating (1,412 chars)... ok
+  [train #114] moderating (14,859 chars)... ok
+  [train #115] moderating (21,645 chars)... ok
+  [train #116] moderating (7,765 chars)... ok
+  [train #117] moderating (25,240 chars)... ok
+  [train #118] moderating (25,360 chars)... ok
+  [train #119] moderating (68,554 chars)... FLAGGED: ['violence']
+  [train #120] moderating (21,991 chars)... ok
+  [train #121] moderating (54,733 chars)... ok
+  [train #122] moderating (9,175 chars)... ok
+  [train #123] moderating (43,107 chars)... ok
+  [train #124] moderating (24,017 chars)... ok
+  [train #125] moderating (43,663 chars)... ok
+  [train #126] moderating (48,907 chars)... ok
+  [train #127] moderating (124,099 chars)... ok
+  [train #128] moderating (37,045 chars)... ok
+  [train #129] moderating (9,049 chars)... ok
+  [train #130] moderating (25,849 chars)... ok
+  [train #131] moderating (28,012 chars)... ok
+  [train #132] moderating (15,379 chars)... ok
+  [train #133] moderating (5,407 chars)... ok
+  [train #134] moderating (19,265 chars)... ok
+  [train #135] moderating (160,598 chars)... ok
+  [train #136] moderating (18,621 chars)... ok
+  [train #137] moderating (45,326 chars)... ok
+  [train #138] moderating (15,637 chars)... ok
+  [train #139] moderating (25,061 chars)... ok
+  [train #140] moderating (36,175 chars)... ok
+  [train #141] moderating (29,809 chars)... ok
+  [train #142] moderating (46,268 chars)... ok
+
+train: kept=133 dropped=9
+categories: {'violence': 9}
+
+=== kavanaugh_eval ===
+  [eval #1] moderating (14,779 chars)... ok
+  [eval #2] moderating (163,271 chars)... ok
+  [eval #3] moderating (31,845 chars)... ok
+  [eval #4] moderating (31,281 chars)... ok
+  [eval #5] moderating (8,262 chars)... ok
+  [eval #6] moderating (36,175 chars)... ok
+  [eval #7] moderating (25,538 chars)... ok
+  [eval #8] moderating (54,302 chars)... ok
+  [eval #9] moderating (48,907 chars)... ok
+  [eval #10] moderating (43,325 chars)... ok
+  [eval #11] moderating (8,262 chars)... ok
+  [eval #12] moderating (38,128 chars)... ok
+  [eval #13] moderating (29,618 chars)... ok
+  [eval #14] moderating (36,725 chars)... ok
+  [eval #15] moderating (38,128 chars)... ok
+  [eval #16] moderating (11,411 chars)... ok
+
+eval: kept=16 dropped=0
+
+TOTAL kept: 149, dropped: 9

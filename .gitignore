@@ -44,3 +44,5 @@ next-env.d.ts
 data_collection/data/
 data_collection/scrape.log
 data_collection/scotus_training_data.zip
+data_collection/*.stdout
+__pycache__/
